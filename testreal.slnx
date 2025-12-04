@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="testreal/testreal.vcxproj" Id="1387b085-2811-47a5-b62d-ee307b3570a4" />
+</Solution>
